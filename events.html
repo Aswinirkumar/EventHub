@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - Events</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">EventHub</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="registrations.html">My Registrations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Event Listing -->
+    <section class="section">
+        <h1>Explore Events</h1>
+
+        <div class="filter-container">
+            <input type="text" id="searchInput"
+                placeholder="Search events..." onkeyup="filterEvents()">
+
+            <select id="categoryFilter" onchange="filterEvents()">
+                <option value="All">All Categories</option>
+                <option value="Technical Workshop">Technical Workshop</option>
+                <option value="Seminar">Seminar</option>
+                <option value="Coding Competition">Coding Competition</option>
+                <option value="Cultural Event">Cultural Event</option>
+                <option value="Career Development">Career Development</option>
+            </select>
+        </div>
+
+        <div id="eventList" class="event-container"></div>
+
+        <p id="noEvents" class="no-events">
+            No matching events found.
+        </p>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="section" id="registration">
+        <h2>Event Registration</h2>
+
+        <form id="registrationForm" class="registration-form">
+
+            <label>Full Name</label>
+            <input type="text" id="fullName" placeholder="Enter your name">
+            <small id="nameError" class="error"></small>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email">
+            <small id="emailError" class="error"></small>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile" maxlength="10" placeholder="Enter mobile number">
+            <small id="mobileError" class="error"></small>
+
+            <label>Gender</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+                <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+            <small id="genderError" class="error"></small>
+
+            <label>Department</label>
+            <select id="department">
+                <option value="">Select Department</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Electronics</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+                <option>Electrical</option>
+                <option>Other</option>
+            </select>
+            <small id="departmentError" class="error"></small>
+
+            <label>Year of Study</label>
+            <select id="year">
+                <option value="">Select Year</option>
+                <option>First Year</option>
+                <option>Second Year</option>
+                <option>Third Year</option>
+                <option>Fourth Year</option>
+                <option>Faculty</option>
+            </select>
+            <small id="yearError" class="error"></small>
+
+            <label>Selected Event</label>
+            <select id="selectedEvent">
+                <option value="">Select Event</option>
+            </select>
+            <small id="eventError" class="error"></small>
+
+            <label>Areas of Interest</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="interest" value="Technology"> Technology</label>
+                <label><input type="checkbox" name="interest" value="Coding"> Coding</label>
+                <label><input type="checkbox" name="interest" value="Design"> Design</label>
+                <label><input type="checkbox" name="interest" value="Management"> Management</label>
+                <label><input type="checkbox" name="interest" value="Arts"> Arts</label>
+            </div>
+            <small id="interestError" class="error"></small>
+
+            <label>Additional Comments</label>
+            <textarea id="comments" rows="4" placeholder="Enter comments"></textarea>
+
+            <button type="submit" class="btn">Submit Registration</button>
+
+        </form>
+
+        <div id="successMessage" class="success-message"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>EventHub</h2>
+        <p>Email: eventhub@example.com</p>
+    </footer>
+
+    <script src="js/events.js"></script>
+    <script src="js/registration.js"></script>
+
+</body>
+</html>

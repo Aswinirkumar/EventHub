@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Registrations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Event<span>Hub</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="registrations.html" class="active">My Registrations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h1>My Registrations</h1>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Registration ID</th>
+                        <th>Participant</th>
+                        <th>Email</th>
+                        <th>Event</th>
+                        <th>Registration Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="registrationTable"></tbody>
+            </table>
+        </div>
+
+        <p id="emptyMessage" class="no-events">
+            No registrations available.
+        </p>
+
+        <div id="registrationDetails" class="details-box"></div>
+    </section>
+
+    <script src="js/events.js"></script>
+    <script src="js/registration.js"></script>
+
+</body>
+</html>

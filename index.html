@@ -1,31 +1,58 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EventHub</title>
+    <title>EventHub - Home</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+    <!-- Navigation Bar -->
     <header>
         <nav class="navbar">
-            <h2 class="logo"> Event<span>Hub</span></h2>
+            <h2 class="logo">Event<span>Hub</span></h2>
+
             <ul class="nav-links">
                 <li><a href="index.html" class="active">Home</a></li>
                 <li><a href="events.html">Events</a></li>
-                <li><a href="index.html#register">Register</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="events.html#registration">Register</a></li>
+                <li><a href="#contact">Contact</a></li>
                 <li><a href="registrations.html">My Registrations</a></li>
-
             </ul>
-        
         </nav>
     </header>
+
+    <!-- Banner Section -->
     <section class="hero">
-       <h2>Upcoming Events</h2>
+        <div class="hero-content">
+            <h1>Welcome to EventHub</h1>
+
+            <p>
+                Discover exciting events, develop your skills
+                and participate in amazing activities.
+            </p>
+
+            <a href="events.html" class="btn">Explore Events</a>
+        </div>
+    </section>
+
+    <!-- Institution Description -->
+    <section class="section">
+        <h2>About Our Events</h2>
+
         <p class="section-description">
-            Explore our latest events and find something interesting.
+            Our institution organizes technical workshops,
+            coding competitions, seminars, cultural programmes
+            and career development sessions to encourage
+            students and faculty members to learn and participate.
         </p>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="section">
+        <h2>Upcoming Events</h2>
 
         <div id="homeEventList" class="event-container"></div>
 
@@ -34,21 +61,71 @@
         </div>
     </section>
 
-    <!-- Registering shortcut -->
-    <section class="section register-banner" id="register">
-        <h2>Ready to Participate?</h2>
-        <p>Find your favourite event and register today!</p>
-        <a href="events.html" class="btn">Register Now</a>
+    <!-- Dashboard -->
+    <section class="section">
+        <h2>EventHub Dashboard</h2>
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+                <h3 id="totalEvents">0</h3>
+                <p>Total Events</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="totalRegistrations">0</h3>
+                <p>Total Registrations</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="technicalEvents">0</h3>
+                <p>Technical Events</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="culturalEvents">0</h3>
+                <p>Cultural Events</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="cancelledRegistrations">0</h3>
+                <p>Cancelled Registrations</p>
+            </div>
+
+        </div>
     </section>
-   <!-- footer -->
+
+    <!-- Register Banner -->
+    <section class="section register-banner">
+        <h2>Ready to Participate?</h2>
+
+        <p>
+            Find your favourite event and register today!
+        </p>
+
+        <a href="events.html#registration" class="btn">
+            Register Now
+        </a>
+    </section>
+
+    <!-- Footer -->
     <footer id="contact">
         <h2>EventHub</h2>
+
         <p>Email: eventhub@example.com</p>
         <p>Phone: +91 9876543210</p>
-        <p>Follow us: Instagram |LinkedIn</p>
+
+        <p>
+            Follow us:
+            <a href="https://www.instagram.com/">Instagram</a> |
+            <a href="https://www.linkedin.com/">LinkedIn</a>
+        </p>
+
         <p>© 2026 EventHub</p>
     </footer>
-<script src="js/events.js"></script>
-<script src="js/dashboard.js"></script>
+
+    <script src="js/events.js"></script>
+    <script src="js/dashboard.js"></script>
+
 </body>
 </html>
